@@ -33,4 +33,3 @@ show standby
 
 Successfully configured HSRP to provide high availability and seamless gateway failover.
 
-> **Note:** Cisco Packet Tracer does not support the `track` command required for HSRP Interface Tracking on the available Cisco IOS image. This feature will be implemented later using GNS3.
